@@ -3,7 +3,7 @@ library;
 ///Package imports
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
 
 ///[EmptyRoomScreen] is a widget that is used to render the empty room screen
 ///This screen is shown when there is only single publisher

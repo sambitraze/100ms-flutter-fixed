@@ -5,8 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_circular_avatar.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_circular_avatar.dart';
 
 ///[AudioLevelAvatar] is a widget that is used to render the audio level avatar
 ///It is used to render the audio level of the peer

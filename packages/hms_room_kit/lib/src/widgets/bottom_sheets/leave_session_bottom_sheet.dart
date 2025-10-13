@@ -6,12 +6,12 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/bottom_sheets/end_service_bottom_sheet.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_subheading_text.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/leave_session_tile.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/bottom_sheets/end_service_bottom_sheet.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_subheading_text.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/leave_session_tile.dart';
 
 class LeaveSessionBottomSheet extends StatefulWidget {
   final MeetingStore meetingStore;

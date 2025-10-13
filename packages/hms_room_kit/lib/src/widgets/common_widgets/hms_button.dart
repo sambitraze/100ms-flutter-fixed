@@ -2,7 +2,7 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
 
 ///[HMSButton] is a button based on HMS theme colors
 class HMSButton extends StatelessWidget {

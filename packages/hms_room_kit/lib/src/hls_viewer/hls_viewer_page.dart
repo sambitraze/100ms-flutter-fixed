@@ -10,20 +10,20 @@ import 'package:tuple/tuple.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/widgets/bottom_sheets/refresh_stream_bottom_sheet.dart';
-import 'package:hms_room_kit/src/hls_viewer/hls_player_desktop_controls.dart';
-import 'package:hms_room_kit/src/widgets/toasts/toast_widget.dart';
-import 'package:hms_room_kit/src/widgets/app_dialogs/audio_device_change_dialog.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_left_room_screen.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_toast_model.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/preview_for_role/preview_for_role_bottom_sheet.dart';
-import 'package:hms_room_kit/src/preview_for_role/preview_for_role_header.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_circular_avatar.dart';
-import 'package:hms_room_kit/src/common/utility_components.dart';
-import 'package:hms_room_kit/src/hls_viewer/hls_player.dart';
-import 'package:hms_room_kit/src/hls_viewer/hls_player_store.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/bottom_sheets/refresh_stream_bottom_sheet.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_player_desktop_controls.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/toast_widget.dart';
+import 'package:hms_room_kit_fixed/src/widgets/app_dialogs/audio_device_change_dialog.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_left_room_screen.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_toast_model.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/preview_for_role/preview_for_role_bottom_sheet.dart';
+import 'package:hms_room_kit_fixed/src/preview_for_role/preview_for_role_header.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_circular_avatar.dart';
+import 'package:hms_room_kit_fixed/src/common/utility_components.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_player.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_player_store.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
 
 ///[HLSViewerPage] is the page that is used to render the HLS Viewer
 class HLSViewerPage extends StatefulWidget {

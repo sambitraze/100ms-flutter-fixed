@@ -1,11 +1,11 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_text_style.dart';
-import 'package:hms_room_kit/src/common/app_color.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_button.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_title_text.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_text_style.dart';
+import 'package:hms_room_kit_fixed/src/common/app_color.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_button.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_title_text.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
 import 'package:provider/provider.dart';
 
 class StartHLSBottomSheet extends StatefulWidget {

@@ -6,21 +6,21 @@ import 'dart:math' as math;
 
 ///Package imports
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/leaderboard_widgets/leaderboard_voter_summary.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/leaderboard_widgets/quiz_leaderboard.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/leaderboard_widgets/leaderboard_voter_summary.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/leaderboard_widgets/quiz_leaderboard.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/model/poll_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_button.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_cross_button.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_title_text.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/live_badge.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/voting_flow_widgets/poll_result_card.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/voting_flow_widgets/poll_vote_card.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/model/poll_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_button.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_cross_button.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_title_text.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/live_badge.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/voting_flow_widgets/poll_result_card.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/voting_flow_widgets/poll_vote_card.dart';
 
 ///[PollVoteBottomSheet] renders the voting bottom sheet for polls
 class PollVoteBottomSheet extends StatefulWidget {

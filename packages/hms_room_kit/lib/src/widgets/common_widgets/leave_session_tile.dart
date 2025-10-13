@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_subheading_text.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_title_text.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_subheading_text.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_title_text.dart';
 
 class LeaveSessionTile extends StatelessWidget {
   final EdgeInsets? tilePadding;

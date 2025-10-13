@@ -1,13 +1,13 @@
 import 'package:dropdown_button2/dropdown_button2.dart';
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_text_style.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_text_style.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
-import 'package:hms_room_kit/src/common/app_color.dart';
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_dropdown.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_subtitle_text.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_title_text.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/common/app_color.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_dropdown.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_subtitle_text.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_title_text.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
 import 'package:provider/provider.dart';
 
 class StatsForNerds extends StatefulWidget {

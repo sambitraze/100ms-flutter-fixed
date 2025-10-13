@@ -11,7 +11,7 @@ import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:collection/collection.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
 
 ///[HLSPlayerStore] is a store that stores the state of the HLS Player
 class HLSPlayerStore extends ChangeNotifier

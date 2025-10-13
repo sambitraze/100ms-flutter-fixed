@@ -4,9 +4,9 @@ library;
 import 'package:flutter/cupertino.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/network_icon_widget.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/peer_name.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/network_icon_widget.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/peer_name.dart';
 
 ///[NameAndNetwork] is a widget that is used to render the name and network of the peer
 ///The widget takes following parameters:

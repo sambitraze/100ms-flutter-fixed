@@ -4,7 +4,7 @@ library;
 import 'package:flutter/material.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_text_style.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_text_style.dart';
 
 ///[HMSTitleText] is a widget that is used to render the title text
 ///It takes following parameters:

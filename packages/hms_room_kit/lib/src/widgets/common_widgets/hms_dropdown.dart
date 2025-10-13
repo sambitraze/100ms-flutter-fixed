@@ -5,7 +5,7 @@ import 'package:dropdown_button2/dropdown_button2.dart';
 import 'package:flutter/material.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
 
 ///[HMSDropDown] is a dropdown that allows the user to select an item from a list of items
 ///It is wrapper around the [DropdownButton2] widget and uses 100ms default themes

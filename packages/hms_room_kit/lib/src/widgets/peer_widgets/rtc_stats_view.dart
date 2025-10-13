@@ -1,10 +1,10 @@
 //Package imports
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_text_style.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_text_style.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
-import 'package:hms_room_kit/src/common/app_color.dart';
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/model/rtc_stats.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/common/app_color.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/model/rtc_stats.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
 import 'package:provider/provider.dart';
 import 'package:tuple/tuple.dart';
 import 'package:flutter/material.dart';

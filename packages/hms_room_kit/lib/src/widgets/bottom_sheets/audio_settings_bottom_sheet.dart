@@ -10,9 +10,9 @@ import 'package:provider/provider.dart';
 import 'package:tuple/tuple.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_cross_button.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_cross_button.dart';
 
 ///This renders the audio device selection bottom sheet only on android
 ///It contains the list of available audio devices

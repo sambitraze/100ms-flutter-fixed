@@ -4,7 +4,7 @@ library;
 import 'package:flutter/material.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
 
 ///This renders the cross button
 class HMSCrossButton extends StatelessWidget {

@@ -4,8 +4,8 @@ library;
 import 'package:flutter/cupertino.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/poll_quiz_selection_button.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/poll_quiz_selection_button.dart';
 
 ///[PollQuizSelectionWidget] renders the widget to select between quiz or poll
 class PollQuizSelectionWidget extends StatefulWidget {

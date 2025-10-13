@@ -5,12 +5,12 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/hmssdk_interactor.dart';
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
-import 'package:hms_room_kit/src/meeting_screen_controller.dart';
-import 'package:hms_room_kit/src/preview/preview_page.dart';
-import 'package:hms_room_kit/src/preview/preview_store.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/hmssdk_interactor.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/src/meeting_screen_controller.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_page.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_store.dart';
 
 ///[PreviewMeetingFlow] decides whether to render preview or meeting
 class PreviewMeetingFlow extends StatefulWidget {

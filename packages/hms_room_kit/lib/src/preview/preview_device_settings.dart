@@ -11,9 +11,9 @@ import 'package:tuple/tuple.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/preview/preview_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_cross_button.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_cross_button.dart';
 
 ///This renders the audio device selection bottom sheet only on android
 ///It contains the list of available audio devices

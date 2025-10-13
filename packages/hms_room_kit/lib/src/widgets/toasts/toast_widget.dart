@@ -2,24 +2,24 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_error_toast.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_streaming_error_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_error_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_streaming_error_toast.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/model/poll_store.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_bring_on_stage_toast.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_chat_pause_resume_toast.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_local_screen_share_toast.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_poll_start_toast.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_recording_error_toast.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_role_change_decline_toast.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_toast_model.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_toasts_type.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_transcription_toast.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/model/poll_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_bring_on_stage_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_chat_pause_resume_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_local_screen_share_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_poll_start_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_recording_error_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_role_change_decline_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_toast_model.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_toasts_type.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_transcription_toast.dart';
 
 ///[ToastWidget] returns toast based on the toast type
 class ToastWidget extends StatelessWidget {

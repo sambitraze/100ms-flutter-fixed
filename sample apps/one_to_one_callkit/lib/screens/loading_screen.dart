@@ -1,6 +1,6 @@
 ///Package imports
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit.dart';
 
 ///[LoadingScreen] class is used to show the loading screen
 class LoadingScreen extends StatelessWidget {

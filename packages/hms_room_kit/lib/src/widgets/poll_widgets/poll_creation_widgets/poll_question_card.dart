@@ -4,17 +4,17 @@ library;
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/bottom_sheets/poll_vote_bottom_sheet.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/poll_creation_widgets/poll_question_bottom_sheet.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/bottom_sheets/poll_vote_bottom_sheet.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/poll_creation_widgets/poll_question_bottom_sheet.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/model/poll_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_button.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/live_badge.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/model/poll_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_button.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/live_badge.dart';
 
 ///[PollQuestionCard] widget renders the cards for poll which are either started, ended, created or are in draft
 class PollQuestionCard extends StatelessWidget {

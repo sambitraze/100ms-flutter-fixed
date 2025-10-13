@@ -2,15 +2,15 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
-import 'package:hms_room_kit/src/preview_meeting_flow.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/src/preview_meeting_flow.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/common/utility_components.dart';
-import 'package:hms_room_kit/src/hmssdk_interactor.dart';
-import 'package:hms_room_kit/src/preview/preview_permissions.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/common/utility_components.dart';
+import 'package:hms_room_kit_fixed/src/hmssdk_interactor.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_permissions.dart';
 
 ///[ScreenController] is the controller for the preview screen
 ///It takes following parameters:

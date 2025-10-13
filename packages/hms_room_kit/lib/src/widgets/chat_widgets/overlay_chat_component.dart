@@ -10,14 +10,14 @@ import 'package:tuple/tuple.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/enums/session_store_keys.dart';
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
-import 'package:hms_room_kit/src/widgets/bottom_sheets/chat_utilities_bottom_sheet.dart';
-import 'package:hms_room_kit/src/widgets/chat_widgets/chat_text_field.dart';
-import 'package:hms_room_kit/src/widgets/chat_widgets/pin_chat_widget.dart';
-import 'package:hms_room_kit/src/widgets/chat_widgets/recipient_selector_chip.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/enums/session_store_keys.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/src/widgets/bottom_sheets/chat_utilities_bottom_sheet.dart';
+import 'package:hms_room_kit_fixed/src/widgets/chat_widgets/chat_text_field.dart';
+import 'package:hms_room_kit_fixed/src/widgets/chat_widgets/pin_chat_widget.dart';
+import 'package:hms_room_kit_fixed/src/widgets/chat_widgets/recipient_selector_chip.dart';
 
 ///[OverlayChatComponent] is a component that is used to show the chat
 class OverlayChatComponent extends StatefulWidget {

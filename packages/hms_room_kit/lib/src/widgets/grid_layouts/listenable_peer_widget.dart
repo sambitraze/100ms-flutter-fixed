@@ -2,12 +2,12 @@
 library;
 
 import 'package:flutter/cupertino.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/peer_tile.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/peer_tile.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 
 ///This widget is used to render the peer tile

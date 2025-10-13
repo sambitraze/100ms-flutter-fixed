@@ -3,14 +3,14 @@ library;
 
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/poll_creation_widgets/poll_question_bottom_sheet.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/poll_creation_widgets/poll_question_bottom_sheet.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_listenable_button.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_subheading_text.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_listenable_button.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_subheading_text.dart';
 
 ///[PollQuizForm] widget renders the poll creation form with poll title.
 class PollQuizForm extends StatefulWidget {

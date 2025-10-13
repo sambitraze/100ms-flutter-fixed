@@ -6,14 +6,14 @@ import 'dart:developer';
 ///Package imports
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:provider/provider.dart';
 import 'package:tuple/tuple.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
 
 ///[PreviewForRoleHeader] is the header of the PreviewForRole screen
 ///It shows the logo, the LIVE icon and the number of participants

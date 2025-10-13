@@ -1,5 +1,5 @@
 import 'dart:io';
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit.dart';
 
 ///This class is only for 100ms internal usage
 /// and should not be edited
@@ -25,8 +25,9 @@ class RoomService {
 
     List<String> codeAndDomain = [];
     String code = "";
-    codeAndDomain =
-        isProd ? url.split(".app.100ms.live") : url.split(".qa-app.100ms.live");
+    codeAndDomain = isProd
+        ? url.split(".app.100ms.live")
+        : url.split(".qa-app.100ms.live");
     code = codeAndDomain[1];
     if (code.contains("meeting")) {
       code = code.split("/meeting/")[1];

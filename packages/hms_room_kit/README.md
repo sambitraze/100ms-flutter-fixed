@@ -21,7 +21,6 @@ This package provides developers with a comprehensive set of tools and component
 | hms_room_kit   | [![Pub Version](https://img.shields.io/pub/v/hms_room_kit)](https://pub.dev/packages/hms_room_kit)     |
 | hmssdk_flutter | [![Pub Version](https://img.shields.io/pub/v/hmssdk_flutter)](https://pub.dev/packages/hmssdk_flutter) |
 
-
 🧱 The Prebuilt QuickStart Guide is [available here](https://www.100ms.live/docs/flutter/v2/quickstart/prebuilt).
 
 📖 Read the Complete Documentation here: https://www.100ms.live/docs/flutter/v2/guides/quickstart
@@ -41,7 +40,6 @@ This package provides developers with a comprehensive set of tools and component
   </a>
 </div>
 
-
 ## 🚂 Setup Guide
 
 1. Sign up on <https://dashboard.100ms.live/register> & visit the Developer tab to access your credentials.
@@ -59,7 +57,7 @@ flutter pub add hms_room_kit
 5. Import the `hms_room_kit` package wherever you wish to use it:
 
 ```dart
-import 'package:hms_room_kit/hmssdk_uikit.dart';
+import 'package:hms_room_kit_fixed/hmssdk_uikit.dart';
 ```
 
 6. Add the `HMSPrebuilt` widget in your widget tree to use the prebuilt ui with correct `roomCode` and desired prebuilt options.
@@ -88,7 +86,7 @@ This guide will walk you through simple instructions to create a video conferenc
     </tr>
 </table>
 
-<!-- |  ![Prebuilt iOS - 3](https://github.com/100mslive/100ms-flutter/assets/93931528/f292bf26-3061-4c9c-925a-981e7dd6c86b) | ![3](https://github.com/100mslive/100ms-flutter/assets/93931528/7875bc6d-597c-4213-98f4-7333a660e689) | 
+<!-- |  ![Prebuilt iOS - 3](https://github.com/100mslive/100ms-flutter/assets/93931528/f292bf26-3061-4c9c-925a-981e7dd6c86b) | ![3](https://github.com/100mslive/100ms-flutter/assets/93931528/7875bc6d-597c-4213-98f4-7333a660e689) |
 |![Prebuilt Flutter - 1](https://github.com/100mslive/100ms-flutter/assets/93931528/cf10216a-93cb-41c9-b0fd-15b2d05611a0) | ![4](https://github.com/100mslive/100ms-flutter/assets/93931528/43263ecf-57e8-4b8d-9bdc-68a72b4ce7fa) | -->
 
 ## Create a sample app
@@ -110,9 +108,9 @@ Once you have the prerequisites, follow the steps below to create a Flutter app.
 
 - Create a Flutter app using the terminal; you can get the [Flutter SDK](https://docs.flutter.dev/get-started/install/macos#get-sdk) and use the below command:
 
-    ```bash section=createFlutterApp
-    flutter create my_app
-    ```
+  ```bash section=createFlutterApp
+  flutter create my_app
+  ```
 
 - Once the app is created, open it in VS code.
 
@@ -197,46 +195,47 @@ Please follow the below instructions to test the app for iOS Platform
 ```
 platform :ios, '12.0'
 ```
+
 2. Allow camera, recording audio and internet permissions by adding the below snippet to the `ios/Runner/info.plist` file.
 
-    ```
-    <key>NSMicrophoneUsageDescription</key>
-    <string>{YourAppName} wants to use your microphone</string>
+   ```
+   <key>NSMicrophoneUsageDescription</key>
+   <string>{YourAppName} wants to use your microphone</string>
 
-    <key>NSCameraUsageDescription</key>
-    <string>{YourAppName} wants to use your camera</string>
+   <key>NSCameraUsageDescription</key>
+   <string>{YourAppName} wants to use your camera</string>
 
-    <key>NSLocalNetworkUsageDescription</key>
-    <string>{YourAppName} App wants to use your local network</string>
+   <key>NSLocalNetworkUsageDescription</key>
+   <string>{YourAppName} App wants to use your local network</string>
 
-    <key>NSBluetoothAlwaysUsageDescription</key>
-	<string>{YourAppName} needs access to bluetooth to connect to nearby devices.</string>
-    ```
+   <key>NSBluetoothAlwaysUsageDescription</key>
+   <string>{YourAppName} needs access to bluetooth to connect to nearby devices.</string>
+   ```
 
 3. Add the below snippet to the `ios/Podfile` in post_install section:
 
-    ```
-    target.build_configurations.each do |config|
-    config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= [
-        '$(inherited)',
-        ## dart: PermissionGroup.camera
-        'PERMISSION_CAMERA=1',
+   ```
+   target.build_configurations.each do |config|
+   config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= [
+       '$(inherited)',
+       ## dart: PermissionGroup.camera
+       'PERMISSION_CAMERA=1',
 
-        ## dart: PermissionGroup.microphone
-        'PERMISSION_MICROPHONE=1',
+       ## dart: PermissionGroup.microphone
+       'PERMISSION_MICROPHONE=1',
 
-        ## dart: PermissionGroup.bluetooth
-        'PERMISSION_BLUETOOTH=1',
-    ]
-    end
-    ```
+       ## dart: PermissionGroup.bluetooth
+       'PERMISSION_BLUETOOTH=1',
+   ]
+   end
+   ```
 
 4. To add PIP support in your iOS app:
 
 - Minimum Requirements:
-    - Minimum iOS version required to support PiP is iOS 15
-    - Minimum `hmssdk_flutter` SDK version required is 1.3.0
-    - Your app should have [com.apple.developer.avfoundation.multitasking-camera-access)(https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_developer_avfoundation_multitasking-camera-access) Entitlement to use PiP Mode.
+  - Minimum iOS version required to support PiP is iOS 15
+  - Minimum `hmssdk_flutter` SDK version required is 1.3.0
+  - Your app should have [com.apple.developer.avfoundation.multitasking-camera-access)(https://developer.apple.com/documentation/bundleresources/entitlements/com_apple_developer_avfoundation_multitasking-camera-access) Entitlement to use PiP Mode.
 
 Your app needs to run on iOS 13.5 or later to use the entitlement. Without the entitlement, the system disables the camera access for your app. When your app enters PIP mode, it needs this entitlement to continue using the camera.
 

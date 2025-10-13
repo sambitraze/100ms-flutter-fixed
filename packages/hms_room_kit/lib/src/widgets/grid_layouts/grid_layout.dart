@@ -4,13 +4,13 @@ library;
 import 'package:flutter/cupertino.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/five_tile_layout.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/four_tile_layout.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/listenable_peer_widget.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/six_tile_layout.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/three_tile_layout.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/two_tile_layout.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/five_tile_layout.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/four_tile_layout.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/listenable_peer_widget.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/six_tile_layout.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/three_tile_layout.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/two_tile_layout.dart';
 
 ///This renders the tile layout for different peers based on the number of peers in the room
 class GridLayout extends StatefulWidget {

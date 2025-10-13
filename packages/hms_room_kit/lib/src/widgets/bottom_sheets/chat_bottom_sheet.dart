@@ -8,17 +8,17 @@ import 'package:tuple/tuple.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 
 //Project imports
-import 'package:hms_room_kit/src/widgets/chat_widgets/hms_empty_chat_widget.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/message_container.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/chat_widgets/pin_chat_widget.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/widgets/chat_widgets/recipient_selector_chip.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_error_toast.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_toast_model.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_toasts_type.dart';
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
-import 'package:hms_room_kit/src/widgets/chat_widgets/chat_text_utility.dart';
+import 'package:hms_room_kit_fixed/src/widgets/chat_widgets/hms_empty_chat_widget.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/message_container.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/chat_widgets/pin_chat_widget.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/widgets/chat_widgets/recipient_selector_chip.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_error_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_toast_model.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_toasts_type.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/src/widgets/chat_widgets/chat_text_utility.dart';
 
 ///[ChatBottomSheet] is a bottom sheet that is used to render the bottom sheet for chat
 class ChatBottomSheet extends StatefulWidget {

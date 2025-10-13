@@ -4,9 +4,9 @@ library;
 import 'package:flutter/material.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/hls_viewer/hls_viewer_bottom_navigation_bar.dart';
-import 'package:hms_room_kit/src/hls_viewer/hls_viewer_header.dart';
-import 'package:hms_room_kit/src/hls_viewer/hls_viewer_mid_section.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_viewer_bottom_navigation_bar.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_viewer_header.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_viewer_mid_section.dart';
 
 ///[HLSPlayerOverlayOptions] renders the overlay options for the HLS Player
 class HLSPlayerOverlayOptions extends StatelessWidget {

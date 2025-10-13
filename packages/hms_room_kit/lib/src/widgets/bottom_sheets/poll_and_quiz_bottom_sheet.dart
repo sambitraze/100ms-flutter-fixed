@@ -2,17 +2,17 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/poll_creation_widgets/poll_quiz_form.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/poll_quiz_selection_widget.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/poll_creation_widgets/poll_quiz_form.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/poll_quiz_selection_widget.dart';
 import 'package:provider/provider.dart';
 import 'package:tuple/tuple.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/model/poll_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_cross_button.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/poll_creation_widgets/poll_question_card.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/model/poll_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_cross_button.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/poll_creation_widgets/poll_question_card.dart';
 
 ///[PollAndQuizBottomSheet] renders the poll and quiz creation UI
 class PollAndQuizBottomSheet extends StatefulWidget {

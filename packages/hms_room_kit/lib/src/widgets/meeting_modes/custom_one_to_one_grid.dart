@@ -8,12 +8,12 @@ import 'package:provider/provider.dart';
 import 'package:tuple/tuple.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/widgets/whiteboard_screenshare/whiteboard_screenshare_store.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/grid_layout.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/screen_share_grid_layout.dart';
+import 'package:hms_room_kit_fixed/src/widgets/whiteboard_screenshare/whiteboard_screenshare_store.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/grid_layout.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/screen_share_grid_layout.dart';
 
 ///This widget renders the grid view of the meeting screen with inset tile
 ///The grid view is rendered based on the number of peers in the meeting

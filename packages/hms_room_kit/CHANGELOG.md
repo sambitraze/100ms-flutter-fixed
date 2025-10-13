@@ -6,6 +6,15 @@
 | hmssdk_flutter | [![Pub Version](https://img.shields.io/pub/v/hmssdk_flutter)](https://pub.dev/packages/hmssdk_flutter) |
 | hms_video_plugin | [![Pub Version](https://img.shields.io/pub/v/hms_video_plugin)](https://pub.dev/packages/hms_video_plugin) |
 
+## 1.1.7 (2025-06-07)
+
+### 🚀 Added
+- Updated `intl` version to `^0.20.2` to resolve conflicts with `flutter_localizations`.
+
+### 🔄 Changed
+- Bumped the version of `intl` to align with the required version for `flutter_localizations` in the custom package fork.
+
+
 # 1.10.6 - 2024-09-17
 
 | Package                     | Version                                                                                                                                  |

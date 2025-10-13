@@ -7,9 +7,9 @@ import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_embedded_button.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_embedded_button.dart';
 
 ///[PreviewForRoleBottomSheet] is the bottom sheet that is shown when the user is invited to join the stage
 ///This bottom sheet shows the audio, video and camera buttons and the join now and decline buttons

@@ -9,18 +9,18 @@ import 'package:provider/provider.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/meeting_screen_controller.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/common/utility_components.dart';
-import 'package:hms_room_kit/src/preview/preview_bottom_button_section.dart';
-import 'package:hms_room_kit/src/preview/preview_header.dart';
-import 'package:hms_room_kit/src/preview/preview_join_button.dart';
-import 'package:hms_room_kit/src/preview/preview_network_indicator.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_circular_avatar.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_loader.dart';
-import 'package:hms_room_kit/src/widgets/hms_buttons/hms_back_button.dart';
-import 'package:hms_room_kit/src/preview/preview_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_listenable_button.dart';
+import 'package:hms_room_kit_fixed/src/meeting_screen_controller.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/common/utility_components.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_bottom_button_section.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_header.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_join_button.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_network_indicator.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_circular_avatar.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_loader.dart';
+import 'package:hms_room_kit_fixed/src/widgets/hms_buttons/hms_back_button.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_listenable_button.dart';
 
 ///This renders the Preview Screen
 class PreviewPage extends StatefulWidget {

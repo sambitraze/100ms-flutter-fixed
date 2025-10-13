@@ -4,7 +4,7 @@ library;
 import 'package:flutter/cupertino.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/widgets/toasts/hms_toasts_type.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_toasts_type.dart';
 
 ///[HMSToastModel] is a model that is used to store the toasts data
 ///It takes the following parameters:

@@ -1,5 +1,5 @@
 //Class contains the constants used throughout the application
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 
 /// This class contains the constants used throughout the application

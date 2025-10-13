@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_text_style.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_text_style.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
 import 'package:provider/provider.dart';
 
 ///This returns the text (Degraded) if the video track is degraded

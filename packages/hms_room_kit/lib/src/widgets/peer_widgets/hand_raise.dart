@@ -4,8 +4,8 @@ import 'package:flutter_svg/svg.dart';
 import 'package:provider/provider.dart';
 
 //Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
 
 ///[HandRaise] is a widget that is used to render the hand raise icon on peer tile
 class HandRaise extends StatelessWidget {

@@ -4,8 +4,8 @@ library;
 import 'package:flutter/cupertino.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/listenable_peer_widget.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/listenable_peer_widget.dart';
 
 ///This widget renders five tiles on a page
 ///The five tiles are rendered in a 2x2 grid with fifth tile at the bottom center

@@ -5,7 +5,7 @@ import 'dart:io';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 
 //Project imports
-import 'package:hms_room_kit/src/common/utility_functions.dart';
+import 'package:hms_room_kit_fixed/src/common/utility_functions.dart';
 
 ///[HMSSDKInteractor] is the class which is used to interact with the SDK
 ///It contains all the methods that are required to interact with the SDK

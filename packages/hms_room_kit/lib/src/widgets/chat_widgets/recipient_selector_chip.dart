@@ -7,10 +7,10 @@ import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/chat_widgets/recipient_selector_widget.dart';
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/chat_widgets/recipient_selector_widget.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
 
 ///[ReceipientSelectorChip] is a widget that is used to render the receipient selector chip
 class ReceipientSelectorChip extends StatefulWidget {

@@ -4,7 +4,7 @@ import 'dart:convert';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:url_launcher/url_launcher.dart';
 
@@ -38,8 +38,9 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
   }
 
   Future<void> _getAppSettings() async {
-    final String sdkVersions = await rootBundle
-        .loadString('packages/hmssdk_flutter/assets/sdk-versions.json');
+    final String sdkVersions = await rootBundle.loadString(
+      'packages/hmssdk_flutter/assets/sdk-versions.json',
+    );
     versions = json.decode(sdkVersions);
     if (versions['flutter'] == null) {
       throw const FormatException("flutter version not found");
@@ -73,7 +74,7 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
 
     isVirtualBackgroundEnabled =
         await Utilities.getBoolData(key: 'is_virtual_background_enabled') ??
-            false;
+        false;
 
     WidgetsBinding.instance.addPostFrameCallback((_) {
       setState(() {});
@@ -122,10 +123,11 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                     Text(
                       "App Settings",
                       style: HMSTextStyle.setTextStyle(
-                          fontSize: 16,
-                          color: themeDefaultColor,
-                          letterSpacing: 0.15,
-                          fontWeight: FontWeight.w600),
+                        fontSize: 16,
+                        color: themeDefaultColor,
+                        letterSpacing: 0.15,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                   ],
                 ),
@@ -143,15 +145,12 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                       },
                     ),
                   ],
-                )
+                ),
               ],
             ),
             Padding(
               padding: const EdgeInsets.only(top: 15, bottom: 10),
-              child: Divider(
-                color: dividerColor,
-                height: 5,
-              ),
+              child: Divider(color: dividerColor, height: 5),
             ),
             Expanded(
               child: ListView(
@@ -199,28 +198,34 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                     leading: SvgPicture.asset(
                       "packages/hms_room_kit/lib/src/assets/icons/bug.svg",
                       fit: BoxFit.scaleDown,
-                      colorFilter:
-                          ColorFilter.mode(themeDefaultColor, BlendMode.srcIn),
+                      colorFilter: ColorFilter.mode(
+                        themeDefaultColor,
+                        BlendMode.srcIn,
+                      ),
                     ),
                     title: Text(
                       "Enable Debug Mode",
                       semanticsLabel: "fl_enable_debug_mode",
                       style: HMSTextStyle.setTextStyle(
-                          fontSize: 14,
-                          color: themeDefaultColor,
-                          letterSpacing: 0.25,
-                          fontWeight: FontWeight.w600),
+                        fontSize: 14,
+                        color: themeDefaultColor,
+                        letterSpacing: 0.25,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                     trailing: CupertinoSwitch(
-                        activeColor: hmsdefaultColor,
-                        value: isDebugMode,
-                        onChanged: (value) => {
-                              isDebugMode = value,
-                              Utilities.saveBoolData(
-                                  key: 'enable-debug-mode', value: value),
-                              AppDebugConfig.isDebugMode = value,
-                              setState(() {})
-                            }),
+                      activeColor: hmsdefaultColor,
+                      value: isDebugMode,
+                      onChanged: (value) => {
+                        isDebugMode = value,
+                        Utilities.saveBoolData(
+                          key: 'enable-debug-mode',
+                          value: value,
+                        ),
+                        AppDebugConfig.isDebugMode = value,
+                        setState(() {}),
+                      },
+                    ),
                   ),
                   // ListTile(
                   //   horizontalTitleGap: 2,
@@ -262,21 +267,25 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                       "Mirror Camera",
                       semanticsLabel: "fl_mirror_camera_enable",
                       style: HMSTextStyle.setTextStyle(
-                          fontSize: 14,
-                          color: themeDefaultColor,
-                          letterSpacing: 0.25,
-                          fontWeight: FontWeight.w600),
+                        fontSize: 14,
+                        color: themeDefaultColor,
+                        letterSpacing: 0.25,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                     trailing: CupertinoSwitch(
-                        activeColor: hmsdefaultColor,
-                        value: mirrorCamera,
-                        onChanged: (value) => {
-                              mirrorCamera = value,
-                              Utilities.saveBoolData(
-                                  key: 'mirror-camera', value: value),
-                              AppDebugConfig.mirrorCamera = value,
-                              setState(() {})
-                            }),
+                      activeColor: hmsdefaultColor,
+                      value: mirrorCamera,
+                      onChanged: (value) => {
+                        mirrorCamera = value,
+                        Utilities.saveBoolData(
+                          key: 'mirror-camera',
+                          value: value,
+                        ),
+                        AppDebugConfig.mirrorCamera = value,
+                        setState(() {}),
+                      },
+                    ),
                   ),
                   ListTile(
                     horizontalTitleGap: 2,
@@ -285,28 +294,34 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                     leading: SvgPicture.asset(
                       "packages/hms_room_kit/lib/src/assets/icons/pencil.svg",
                       fit: BoxFit.scaleDown,
-                      colorFilter:
-                          ColorFilter.mode(themeDefaultColor, BlendMode.srcIn),
+                      colorFilter: ColorFilter.mode(
+                        themeDefaultColor,
+                        BlendMode.srcIn,
+                      ),
                     ),
                     title: Text(
                       "Name Change On Preview",
                       semanticsLabel: "fl_disable_name_change_on_preview",
                       style: HMSTextStyle.setTextStyle(
-                          fontSize: 14,
-                          color: themeDefaultColor,
-                          letterSpacing: 0.25,
-                          fontWeight: FontWeight.w600),
+                        fontSize: 14,
+                        color: themeDefaultColor,
+                        letterSpacing: 0.25,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                     trailing: CupertinoSwitch(
-                        activeColor: hmsdefaultColor,
-                        value: nameChangeOnPreview,
-                        onChanged: (value) => {
-                              nameChangeOnPreview = value,
-                              Utilities.saveBoolData(
-                                  key: 'name-change-on-preview', value: value),
-                              AppDebugConfig.nameChangeOnPreview = value,
-                              setState(() {})
-                            }),
+                      activeColor: hmsdefaultColor,
+                      value: nameChangeOnPreview,
+                      onChanged: (value) => {
+                        nameChangeOnPreview = value,
+                        Utilities.saveBoolData(
+                          key: 'name-change-on-preview',
+                          value: value,
+                        ),
+                        AppDebugConfig.nameChangeOnPreview = value,
+                        setState(() {}),
+                      },
+                    ),
                   ),
                   ListTile(
                     horizontalTitleGap: 2,
@@ -314,28 +329,31 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                     contentPadding: EdgeInsets.zero,
                     leading: SvgPicture.asset(
                       'packages/hms_room_kit/lib/src/assets/icons/stats.svg',
-                      colorFilter:
-                          ColorFilter.mode(themeDefaultColor, BlendMode.srcIn),
+                      colorFilter: ColorFilter.mode(
+                        themeDefaultColor,
+                        BlendMode.srcIn,
+                      ),
                     ),
                     title: Text(
                       "Enable Stats",
                       semanticsLabel: "fl_stats_enable",
                       style: HMSTextStyle.setTextStyle(
-                          fontSize: 14,
-                          color: themeDefaultColor,
-                          letterSpacing: 0.25,
-                          fontWeight: FontWeight.w600),
+                        fontSize: 14,
+                        color: themeDefaultColor,
+                        letterSpacing: 0.25,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                     trailing: CupertinoSwitch(
-                        activeColor: hmsdefaultColor,
-                        value: showStats,
-                        onChanged: (value) => {
-                              showStats = value,
-                              Utilities.saveBoolData(
-                                  key: 'show-stats', value: value),
-                              AppDebugConfig.showStats = value,
-                              setState(() {})
-                            }),
+                      activeColor: hmsdefaultColor,
+                      value: showStats,
+                      onChanged: (value) => {
+                        showStats = value,
+                        Utilities.saveBoolData(key: 'show-stats', value: value),
+                        AppDebugConfig.showStats = value,
+                        setState(() {}),
+                      },
+                    ),
                   ),
                   if (Platform.isAndroid)
                     ListTile(
@@ -345,29 +363,33 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                       leading: SvgPicture.asset(
                         'packages/hms_room_kit/lib/src/assets/icons/decoder.svg',
                         colorFilter: ColorFilter.mode(
-                            themeDefaultColor, BlendMode.srcIn),
+                          themeDefaultColor,
+                          BlendMode.srcIn,
+                        ),
                       ),
                       title: Text(
                         "Software Decoder",
                         semanticsLabel: "fl_software_decoder_enable",
                         style: HMSTextStyle.setTextStyle(
-                            fontSize: 14,
-                            color: themeDefaultColor,
-                            letterSpacing: 0.25,
-                            fontWeight: FontWeight.w600),
+                          fontSize: 14,
+                          color: themeDefaultColor,
+                          letterSpacing: 0.25,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                       trailing: CupertinoSwitch(
-                          activeColor: hmsdefaultColor,
-                          value: isSoftwareDecoderDisabled,
-                          onChanged: (value) => {
-                                isSoftwareDecoderDisabled = value,
-                                Utilities.saveBoolData(
-                                    key: 'software-decoder-disabled',
-                                    value: value),
-                                AppDebugConfig.isSoftwareDecoderDisabled =
-                                    value,
-                                setState(() {})
-                              }),
+                        activeColor: hmsdefaultColor,
+                        value: isSoftwareDecoderDisabled,
+                        onChanged: (value) => {
+                          isSoftwareDecoderDisabled = value,
+                          Utilities.saveBoolData(
+                            key: 'software-decoder-disabled',
+                            value: value,
+                          ),
+                          AppDebugConfig.isSoftwareDecoderDisabled = value,
+                          setState(() {}),
+                        },
+                      ),
                     ),
                   if (Platform.isIOS)
                     ListTile(
@@ -377,27 +399,33 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                       leading: SvgPicture.asset(
                         'packages/hms_room_kit/lib/src/assets/icons/settings.svg',
                         colorFilter: ColorFilter.mode(
-                            themeDefaultColor, BlendMode.srcIn),
+                          themeDefaultColor,
+                          BlendMode.srcIn,
+                        ),
                       ),
                       title: Text(
                         "Disable Audio Mixer",
                         semanticsLabel: "fl_track_settings",
                         style: HMSTextStyle.setTextStyle(
-                            fontSize: 14,
-                            color: themeDefaultColor,
-                            letterSpacing: 0.25,
-                            fontWeight: FontWeight.w600),
+                          fontSize: 14,
+                          color: themeDefaultColor,
+                          letterSpacing: 0.25,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                       trailing: CupertinoSwitch(
-                          activeColor: hmsdefaultColor,
-                          value: isAudioMixerDisabled,
-                          onChanged: (value) => {
-                                isAudioMixerDisabled = value,
-                                Utilities.saveBoolData(
-                                    key: 'audio-mixer-disabled', value: value),
-                                AppDebugConfig.isAudioMixerDisabled = value,
-                                setState(() {})
-                              }),
+                        activeColor: hmsdefaultColor,
+                        value: isAudioMixerDisabled,
+                        onChanged: (value) => {
+                          isAudioMixerDisabled = value,
+                          Utilities.saveBoolData(
+                            key: 'audio-mixer-disabled',
+                            value: value,
+                          ),
+                          AppDebugConfig.isAudioMixerDisabled = value,
+                          setState(() {}),
+                        },
+                      ),
                     ),
                   ListTile(
                     horizontalTitleGap: 2,
@@ -405,28 +433,34 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                     contentPadding: EdgeInsets.zero,
                     leading: SvgPicture.asset(
                       'packages/hms_room_kit/lib/src/assets/icons/simulcast.svg',
-                      colorFilter:
-                          ColorFilter.mode(themeDefaultColor, BlendMode.srcIn),
+                      colorFilter: ColorFilter.mode(
+                        themeDefaultColor,
+                        BlendMode.srcIn,
+                      ),
                     ),
                     title: Text(
                       "Enable Auto Simulcast",
                       semanticsLabel: "fl_auto_simulcast",
                       style: HMSTextStyle.setTextStyle(
-                          fontSize: 14,
-                          color: themeDefaultColor,
-                          letterSpacing: 0.25,
-                          fontWeight: FontWeight.w600),
+                        fontSize: 14,
+                        color: themeDefaultColor,
+                        letterSpacing: 0.25,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                     trailing: CupertinoSwitch(
-                        activeColor: hmsdefaultColor,
-                        value: isAutoSimulcast,
-                        onChanged: (value) => {
-                              isAutoSimulcast = value,
-                              Utilities.saveBoolData(
-                                  key: 'is-auto-simulcast', value: value),
-                              AppDebugConfig.isAutoSimulcast = value,
-                              setState(() {})
-                            }),
+                      activeColor: hmsdefaultColor,
+                      value: isAutoSimulcast,
+                      onChanged: (value) => {
+                        isAutoSimulcast = value,
+                        Utilities.saveBoolData(
+                          key: 'is-auto-simulcast',
+                          value: value,
+                        ),
+                        AppDebugConfig.isAutoSimulcast = value,
+                        setState(() {}),
+                      },
+                    ),
                   ),
                   ListTile(
                     horizontalTitleGap: 2,
@@ -434,41 +468,50 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                     contentPadding: EdgeInsets.zero,
                     leading: SvgPicture.asset(
                       'packages/hms_room_kit/lib/src/assets/icons/local_capture.svg',
-                      colorFilter:
-                          ColorFilter.mode(themeDefaultColor, BlendMode.srcIn),
+                      colorFilter: ColorFilter.mode(
+                        themeDefaultColor,
+                        BlendMode.srcIn,
+                      ),
                     ),
                     title: Text(
                       "Enable Virtual Background",
                       semanticsLabel: "fl_virtual_background",
                       style: HMSTextStyle.setTextStyle(
-                          fontSize: 14,
-                          color: themeDefaultColor,
-                          letterSpacing: 0.25,
-                          fontWeight: FontWeight.w600),
+                        fontSize: 14,
+                        color: themeDefaultColor,
+                        letterSpacing: 0.25,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                     trailing: CupertinoSwitch(
-                        activeColor: hmsdefaultColor,
-                        value: isVirtualBackgroundEnabled,
-                        onChanged: (value) => {
-                              isVirtualBackgroundEnabled = value,
-                              Utilities.saveBoolData(
-                                  key: 'is_virtual_background_enabled',
-                                  value: value),
-                              AppDebugConfig.isVirtualBackgroundEnabled = value,
-                              setState(() {})
-                            }),
+                      activeColor: hmsdefaultColor,
+                      value: isVirtualBackgroundEnabled,
+                      onChanged: (value) => {
+                        isVirtualBackgroundEnabled = value,
+                        Utilities.saveBoolData(
+                          key: 'is_virtual_background_enabled',
+                          value: value,
+                        ),
+                        AppDebugConfig.isVirtualBackgroundEnabled = value,
+                        setState(() {}),
+                      },
+                    ),
                   ),
                   GestureDetector(
                     onTap: () {
                       showDialog(
-                          context: context,
-                          builder: (_) => AudioModeSelectDialog(
-                              currentAudioMode: currentAudioMode,
-                              changeAudioMode: (newMode) {
-                                setAudioMode(newMode);
-                                Utilities.saveIntData(
-                                    key: "audio-mode", value: newMode.index);
-                              }));
+                        context: context,
+                        builder: (_) => AudioModeSelectDialog(
+                          currentAudioMode: currentAudioMode,
+                          changeAudioMode: (newMode) {
+                            setAudioMode(newMode);
+                            Utilities.saveIntData(
+                              key: "audio-mode",
+                              value: newMode.index,
+                            );
+                          },
+                        ),
+                      );
                     },
                     child: ListTile(
                       horizontalTitleGap: 2,
@@ -478,16 +521,19 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                         "packages/hms_room_kit/lib/src/assets/icons/audio_mode.svg",
                         fit: BoxFit.scaleDown,
                         colorFilter: ColorFilter.mode(
-                            themeDefaultColor, BlendMode.srcIn),
+                          themeDefaultColor,
+                          BlendMode.srcIn,
+                        ),
                       ),
                       title: Text(
                         "Audio Mode",
                         semanticsLabel: "fl_audio_mode",
                         style: HMSTextStyle.setTextStyle(
-                            fontSize: 14,
-                            color: themeDefaultColor,
-                            letterSpacing: 0.25,
-                            fontWeight: FontWeight.w600),
+                          fontSize: 14,
+                          color: themeDefaultColor,
+                          letterSpacing: 0.25,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                       trailing: Text(currentAudioMode.name),
                     ),
@@ -532,17 +578,20 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                     contentPadding: EdgeInsets.zero,
                     leading: SvgPicture.asset(
                       'packages/hms_room_kit/lib/src/assets/icons/bug.svg',
-                      colorFilter:
-                          ColorFilter.mode(themeDefaultColor, BlendMode.srcIn),
+                      colorFilter: ColorFilter.mode(
+                        themeDefaultColor,
+                        BlendMode.srcIn,
+                      ),
                     ),
                     title: Text(
                       "Ask on Discord",
                       semanticsLabel: "fl_ask_feedback",
                       style: HMSTextStyle.setTextStyle(
-                          fontSize: 14,
-                          color: themeDefaultColor,
-                          letterSpacing: 0.25,
-                          fontWeight: FontWeight.w600),
+                        fontSize: 14,
+                        color: themeDefaultColor,
+                        letterSpacing: 0.25,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                   ),
                   SizedBox(
@@ -555,19 +604,21 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                         "App Version",
                         semanticsLabel: "app_version",
                         style: HMSTextStyle.setTextStyle(
-                            fontSize: 12,
-                            color: themeDefaultColor,
-                            letterSpacing: 0.25,
-                            fontWeight: FontWeight.w400),
+                          fontSize: 12,
+                          color: themeDefaultColor,
+                          letterSpacing: 0.25,
+                          fontWeight: FontWeight.w400,
+                        ),
                       ),
                       trailing: Text(
                         widget.appVersion,
                         semanticsLabel: "app_version",
                         style: HMSTextStyle.setTextStyle(
-                            fontSize: 12,
-                            color: themeDefaultColor,
-                            letterSpacing: 0.25,
-                            fontWeight: FontWeight.w400),
+                          fontSize: 12,
+                          color: themeDefaultColor,
+                          letterSpacing: 0.25,
+                          fontWeight: FontWeight.w400,
+                        ),
                       ),
                     ),
                   ),
@@ -581,19 +632,21 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                         "HMSSDK Version",
                         semanticsLabel: "hmssdk_version",
                         style: HMSTextStyle.setTextStyle(
-                            fontSize: 12,
-                            color: themeDefaultColor,
-                            letterSpacing: 0.25,
-                            fontWeight: FontWeight.w400),
+                          fontSize: 12,
+                          color: themeDefaultColor,
+                          letterSpacing: 0.25,
+                          fontWeight: FontWeight.w400,
+                        ),
                       ),
                       trailing: Text(
                         versions["flutter"] ?? "",
                         semanticsLabel: "hmssdk_version",
                         style: HMSTextStyle.setTextStyle(
-                            fontSize: 12,
-                            color: themeDefaultColor,
-                            letterSpacing: 0.25,
-                            fontWeight: FontWeight.w400),
+                          fontSize: 12,
+                          color: themeDefaultColor,
+                          letterSpacing: 0.25,
+                          fontWeight: FontWeight.w400,
+                        ),
                       ),
                     ),
                   ),
@@ -610,10 +663,11 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                           ? "android_sdk_version"
                           : "iOS_sdk_version",
                       style: HMSTextStyle.setTextStyle(
-                          fontSize: 12,
-                          color: themeDefaultColor,
-                          letterSpacing: 0.25,
-                          fontWeight: FontWeight.w400),
+                        fontSize: 12,
+                        color: themeDefaultColor,
+                        letterSpacing: 0.25,
+                        fontWeight: FontWeight.w400,
+                      ),
                     ),
                     trailing: Text(
                       Platform.isAndroid
@@ -623,10 +677,11 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
                           ? "android_sdk_version"
                           : "iOS_sdk_version",
                       style: HMSTextStyle.setTextStyle(
-                          fontSize: 12,
-                          color: themeDefaultColor,
-                          letterSpacing: 0.25,
-                          fontWeight: FontWeight.w400),
+                        fontSize: 12,
+                        color: themeDefaultColor,
+                        letterSpacing: 0.25,
+                        fontWeight: FontWeight.w400,
+                      ),
                     ),
                   ),
                 ],
@@ -635,10 +690,12 @@ class _AppSettingsBottomSheetState extends State<AppSettingsBottomSheet> {
             Padding(
               padding: const EdgeInsets.only(left: 8.0, right: 8, bottom: 15),
               child: Center(
-                  child: HMSTitleText(
-                      text: "Made with ❤️ by 100ms",
-                      textColor: themeDefaultColor)),
-            )
+                child: HMSTitleText(
+                  text: "Made with ❤️ by 100ms",
+                  textColor: themeDefaultColor,
+                ),
+              ),
+            ),
           ],
         ),
       ),

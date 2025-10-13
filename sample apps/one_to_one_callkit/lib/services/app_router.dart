@@ -3,7 +3,7 @@ import 'dart:developer';
 
 ///Package imports
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit.dart';
 import 'package:one_to_one_callkit/main.dart';
 import 'package:one_to_one_callkit/screens/loading_screen.dart';
 import 'package:uuid/uuid.dart';
@@ -19,11 +19,15 @@ class AppRoute {
     switch (settings.name) {
       case homePage:
         return MaterialPageRoute(
-            settings: settings, builder: (_) => const MyHomePage());
+          settings: settings,
+          builder: (_) => const MyHomePage(),
+        );
 
       case loadingPage:
         return MaterialPageRoute(
-            settings: settings, builder: (_) => const LoadingScreen());
+          settings: settings,
+          builder: (_) => const LoadingScreen(),
+        );
 
       case previewPage:
         String? userName, imgURL;
@@ -50,17 +54,19 @@ class AppRoute {
           ///[HMSPrebuilt] is used to create a prebuilt UI for the room
           ///This is the entry point for `hms_room_kit` package
           return MaterialPageRoute(
-              settings: settings,
-              builder: (_) => HMSPrebuilt(
-                  roomCode: roomCode,
-                  onLeave: onLeave,
-                  options: HMSPrebuiltOptions(
-                    userName: userName,
-                    userImgUrl: imgURL,
-                    isVideoCall: isVideoCall ?? true,
-                    userId: const Uuid()
-                        .v4(), // pass your custom unique user identifier here
-                  )));
+            settings: settings,
+            builder: (_) => HMSPrebuilt(
+              roomCode: roomCode,
+              onLeave: onLeave,
+              options: HMSPrebuiltOptions(
+                userName: userName,
+                userImgUrl: imgURL,
+                isVideoCall: isVideoCall ?? true,
+                userId: const Uuid()
+                    .v4(), // pass your custom unique user identifier here
+              ),
+            ),
+          );
         }
       default:
         return null;

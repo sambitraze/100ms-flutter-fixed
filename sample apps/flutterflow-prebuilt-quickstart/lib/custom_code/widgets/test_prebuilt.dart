@@ -4,14 +4,10 @@ import 'package:flutter/material.dart';
 // Begin custom widget code
 // DO NOT REMOVE OR MODIFY THE CODE ABOVE!
 
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit.dart';
 
 class TestPrebuilt extends StatefulWidget {
-  const TestPrebuilt({
-    super.key,
-    this.width,
-    this.height,
-  });
+  const TestPrebuilt({super.key, this.width, this.height});
 
   final double? width;
   final double? height;

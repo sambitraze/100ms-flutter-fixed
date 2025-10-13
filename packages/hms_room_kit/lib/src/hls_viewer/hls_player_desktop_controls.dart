@@ -4,8 +4,8 @@ library;
 import 'package:flutter/material.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/hls_viewer/hls_stream_description.dart';
-import 'package:hms_room_kit/src/widgets/bottom_sheets/chat_bottom_sheet.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_stream_description.dart';
+import 'package:hms_room_kit_fixed/src/widgets/bottom_sheets/chat_bottom_sheet.dart';
 
 ///[HLSPlayerDesktopControls] is the desktop controls for the HLS Player
 class HLSPlayerDesktopControls extends StatefulWidget {

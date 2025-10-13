@@ -1,15 +1,15 @@
 // Package imports
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/common/app_color.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/audio_level_avatar.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/audio_mute_status.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/brb_tag.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/hand_raise.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/more_option.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/network_icon_widget.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/rtc_stats_view.dart';
+import 'package:hms_room_kit_fixed/src/common/app_color.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/audio_level_avatar.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/audio_mute_status.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/brb_tag.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/hand_raise.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/more_option.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/network_icon_widget.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/rtc_stats_view.dart';
 import 'package:provider/provider.dart';
 
 // Project imports

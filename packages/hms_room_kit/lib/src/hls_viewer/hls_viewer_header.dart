@@ -3,14 +3,14 @@ library;
 ///Package imports
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/bottom_sheets/hls_viewer_quality_selector_bottom_sheet.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/bottom_sheets/hls_viewer_quality_selector_bottom_sheet.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/common/utility_components.dart';
-import 'package:hms_room_kit/src/hls_viewer/hls_player_store.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/common/utility_components.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_player_store.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
 import 'package:tuple/tuple.dart';
 
 ///[HLSViewerHeader] is the header of the HLS Viewer screen

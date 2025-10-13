@@ -3,26 +3,26 @@
 import 'package:dropdown_button2/dropdown_button2.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:hms_room_kit/src/widgets/bottom_sheets/leave_session_bottom_sheet.dart';
+import 'package:hms_room_kit_fixed/src/widgets/bottom_sheets/leave_session_bottom_sheet.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:collection/collection.dart';
 import 'package:provider/provider.dart';
 
 //Project imports
-import 'package:hms_room_kit/src/common/app_color.dart';
-import 'package:hms_room_kit/src/common/constants.dart';
-import 'package:hms_room_kit/src/common/utility_functions.dart';
-import 'package:hms_room_kit/src/enums/meeting_mode.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/widgets/app_dialogs/role_change_request_dialog.dart';
-import 'package:hms_room_kit/src/widgets/app_dialogs/track_change_request_dialog.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_dropdown.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_subtitle_text.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_title_text.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_disconnected_toast.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_reconnection_toast.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_text_style.dart';
+import 'package:hms_room_kit_fixed/src/common/app_color.dart';
+import 'package:hms_room_kit_fixed/src/common/constants.dart';
+import 'package:hms_room_kit_fixed/src/common/utility_functions.dart';
+import 'package:hms_room_kit_fixed/src/enums/meeting_mode.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/widgets/app_dialogs/role_change_request_dialog.dart';
+import 'package:hms_room_kit_fixed/src/widgets/app_dialogs/track_change_request_dialog.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_dropdown.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_subtitle_text.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_title_text.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_disconnected_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_reconnection_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_text_style.dart';
 
 ///[UtilityComponents] contains the common components used in the app
 class UtilityComponents {

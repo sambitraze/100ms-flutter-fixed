@@ -5,12 +5,12 @@ import 'package:collection/collection.dart';
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 
 //Project imports
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_text_style.dart';
-import 'package:hms_room_kit/src/common/app_color.dart';
-import 'package:hms_room_kit/src/common/utility_functions.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_dropdown.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_subtitle_text.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_title_text.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_text_style.dart';
+import 'package:hms_room_kit_fixed/src/common/app_color.dart';
+import 'package:hms_room_kit_fixed/src/common/utility_functions.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_dropdown.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_subtitle_text.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_title_text.dart';
 
 class ChangeSimulcastLayerOptionDialog extends StatefulWidget {
   final List<HMSSimulcastLayerDefinition> layerDefinitions;

@@ -5,11 +5,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_subheading_text.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_toast.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_toast_button.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_subheading_text.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_toast.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_toast_button.dart';
 
 ///[HMSLocalScreenShareToast] is a toast that is shown when the user is sharing the screen
 ///It takes the following parameters:

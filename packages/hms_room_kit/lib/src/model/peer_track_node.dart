@@ -3,7 +3,7 @@ import 'package:flutter/foundation.dart';
 
 //Project Imports
 import 'package:hmssdk_flutter/hmssdk_flutter.dart';
-import 'package:hms_room_kit/src/model/rtc_stats.dart';
+import 'package:hms_room_kit_fixed/src/model/rtc_stats.dart';
 
 class PeerTrackNode extends ChangeNotifier {
   HMSPeer peer;

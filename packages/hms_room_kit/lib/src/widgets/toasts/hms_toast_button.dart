@@ -4,7 +4,7 @@ library;
 import 'package:flutter/material.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_subheading_text.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_subheading_text.dart';
 
 ///[HMSToastButton] is a button that is used in the toast
 ///It takes the following parameters:

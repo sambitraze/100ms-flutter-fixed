@@ -9,12 +9,12 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/inset_tile.dart';
-import 'package:hms_room_kit/src/widgets/meeting_modes/custom_one_to_one_grid.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/inset_collapsed_view.dart';
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
-import 'package:hms_room_kit/src/meeting/empty_room_screen.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/inset_tile.dart';
+import 'package:hms_room_kit_fixed/src/widgets/meeting_modes/custom_one_to_one_grid.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/inset_collapsed_view.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/src/meeting/empty_room_screen.dart';
 
 ///[OneToOneMode] is used to render the meeting screen in inset Tile mode
 class OneToOneMode extends StatefulWidget {

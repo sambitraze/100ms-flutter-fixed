@@ -2,7 +2,7 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
 
 ///[HMSEmbeddedButton] is a button that is used to render the buttons with embedded style
 ///The button takes following parameters:

@@ -4,7 +4,7 @@ import 'dart:developer';
 ///Package imports
 import 'package:flutter/material.dart';
 import 'package:flutter_foreground_task/flutter_foreground_task.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit.dart';
 import 'package:hmssdk_flutter_example/foreground_task_handler.dart';
 import 'package:hmssdk_flutter_example/room_service.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
@@ -78,23 +78,29 @@ class _QRCodeScreenState extends State<QRCodeScreen> {
         }
         Utilities.saveStringData(key: "meetingLink", value: rawValue.trim());
         await initForegroundTask();
-        Navigator.of(context).pushReplacement(MaterialPageRoute(
+        Navigator.of(context).pushReplacement(
+          MaterialPageRoute(
             builder: (_) => WithForegroundTask(
-                  child: HMSPrebuilt(
-                      roomCode: Constant.roomCode,
-                      onLeave: stopForegroundTask,
-                      options: HMSPrebuiltOptions(
-                          userName: AppDebugConfig.nameChangeOnPreview
-                              ? null
-                              : "Flutter User",
-                          userId: widget.uuidString,
-                          endPoints: endPoints,
-                          iOSScreenshareConfig: HMSIOSScreenshareConfig(
-                              appGroup: "group.flutterhms",
-                              preferredExtension:
-                                  "live.100ms.flutter.FlutterBroadcastUploadExtension"),
-                          enableNoiseCancellation: true)),
-                )));
+              child: HMSPrebuilt(
+                roomCode: Constant.roomCode,
+                onLeave: stopForegroundTask,
+                options: HMSPrebuiltOptions(
+                  userName: AppDebugConfig.nameChangeOnPreview
+                      ? null
+                      : "Flutter User",
+                  userId: widget.uuidString,
+                  endPoints: endPoints,
+                  iOSScreenshareConfig: HMSIOSScreenshareConfig(
+                    appGroup: "group.flutterhms",
+                    preferredExtension:
+                        "live.100ms.flutter.FlutterBroadcastUploadExtension",
+                  ),
+                  enableNoiseCancellation: true,
+                ),
+              ),
+            ),
+          ),
+        );
       }
     } catch (e) {
       log(e.toString());
@@ -142,38 +148,42 @@ class _QRCodeScreenState extends State<QRCodeScreen> {
                         ],
                       ),
                     ),
-                  )
+                  ),
                 ],
               ),
-              SizedBox(
-                height: 30,
-              ),
+              SizedBox(height: 30),
               Container(
-                  height:
-                      orientation == Orientation.portrait ? height * 0.75 : 500,
-                  width: MediaQuery.of(context).size.width - 40,
-                  child: MobileScanner(
-                      controller: MobileScannerController(
-                          detectionSpeed: DetectionSpeed.noDuplicates,
-                          facing: CameraFacing.back),
-                      onDetect: (capture) => _onQRViewCreated(capture))),
+                height: orientation == Orientation.portrait
+                    ? height * 0.75
+                    : 500,
+                width: MediaQuery.of(context).size.width - 40,
+                child: MobileScanner(
+                  controller: MobileScannerController(
+                    detectionSpeed: DetectionSpeed.noDuplicates,
+                    facing: CameraFacing.back,
+                  ),
+                  onDetect: (capture) => _onQRViewCreated(capture),
+                ),
+              ),
               Padding(
                 padding: const EdgeInsets.symmetric(vertical: 20.0),
                 child: SizedBox(
                   width: width * 0.95,
                   child: ElevatedButton(
                     style: ButtonStyle(
-                        shadowColor:
-                            MaterialStateProperty.all(themeSurfaceColor),
-                        backgroundColor:
-                            MaterialStateProperty.all(Colors.transparent),
-                        side: MaterialStateProperty.all(
-                            BorderSide(color: borderColor)),
-                        shape:
-                            MaterialStateProperty.all<RoundedRectangleBorder>(
-                                RoundedRectangleBorder(
+                      shadowColor: MaterialStateProperty.all(themeSurfaceColor),
+                      backgroundColor: MaterialStateProperty.all(
+                        Colors.transparent,
+                      ),
+                      side: MaterialStateProperty.all(
+                        BorderSide(color: borderColor),
+                      ),
+                      shape: MaterialStateProperty.all<RoundedRectangleBorder>(
+                        RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(8.0),
-                        ))),
+                        ),
+                      ),
+                    ),
                     onPressed: () {
                       Navigator.pop(context);
                     },
@@ -186,17 +196,12 @@ class _QRCodeScreenState extends State<QRCodeScreen> {
                         mainAxisSize: MainAxisSize.min,
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          Icon(
-                            Icons.link,
-                            size: 22,
-                            color: enabledTextColor,
-                          ),
-                          SizedBox(
-                            width: 8,
-                          ),
+                          Icon(Icons.link, size: 22, color: enabledTextColor),
+                          SizedBox(width: 8),
                           HMSTitleText(
-                              text: 'Join with Link Instead',
-                              textColor: enabledTextColor),
+                            text: 'Join with Link Instead',
+                            textColor: enabledTextColor,
+                          ),
                         ],
                       ),
                     ),

@@ -5,14 +5,14 @@ import 'dart:io';
 
 ///Package imports
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/model/transcript_store.dart';
+import 'package:hms_room_kit_fixed/src/model/transcript_store.dart';
 import 'package:provider/provider.dart';
 import 'package:tuple/tuple.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/meeting/meeting_navigation_visibility_controller.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_navigation_visibility_controller.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
 
 ///[TranscriptionView] is a widget that displays the transcription of the meeting
 class TranscriptionView extends StatefulWidget {

@@ -4,7 +4,7 @@ library;
 import 'package:flutter/material.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
 
 ///[SummaryBox] renders the summary box in the leaderboard summary widget
 class SummaryBox extends StatelessWidget {

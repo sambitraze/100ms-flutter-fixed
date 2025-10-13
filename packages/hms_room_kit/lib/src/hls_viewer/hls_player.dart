@@ -6,12 +6,12 @@ import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/hls_viewer/hls_stats_view.dart';
-import 'package:hms_room_kit/src/hls_viewer/hls_player_store.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/hls_viewer/hls_player_overlay_options.dart';
-import 'package:hms_room_kit/src/hls_viewer/hls_waiting_ui.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_stats_view.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_player_store.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_player_overlay_options.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_waiting_ui.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
 
 ///[HLSPlayer] is a component that is used to show the HLS Player
 class HLSPlayer extends StatelessWidget {

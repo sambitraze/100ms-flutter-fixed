@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
 
 ///[HMSTextStyle] returns a text style
 ///TextStyle is returned on the basis of the font family selected on the prebuilt dashboard

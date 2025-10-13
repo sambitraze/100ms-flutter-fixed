@@ -3,16 +3,16 @@
 // ///Package imports
 // import 'package:flutter/material.dart';
 // import 'package:flutter_svg/flutter_svg.dart';
-// import 'package:hms_room_kit/src/meeting/meeting_store.dart';
+// import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
 // import 'package:hms_video_plugin/hms_video_plugin.dart';
 // import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 // import 'package:image_picker/image_picker.dart';
 
 // ///Project imports
-// import 'package:hms_room_kit/hms_room_kit.dart';
-// import 'package:hms_room_kit/src/widgets/common_widgets/hms_cross_button.dart';
-// import 'package:hms_room_kit/src/widgets/common_widgets/hms_subheading_text.dart';
-// import 'package:hms_room_kit/src/widgets/common_widgets/more_option_item.dart';
+// import 'package:hms_room_kit_fixed/hms_room_kit.dart';
+// import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_cross_button.dart';
+// import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_subheading_text.dart';
+// import 'package:hms_room_kit_fixed/src/widgets/common_widgets/more_option_item.dart';
 // import 'package:provider/provider.dart';
 
 // ///[VideoEffectsBottomSheet] is a bottom sheet that is used to change the video effects

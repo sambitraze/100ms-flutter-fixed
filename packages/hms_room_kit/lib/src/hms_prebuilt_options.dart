@@ -1,7 +1,7 @@
 library;
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
 
 ///[HMSPrebuiltOptions] is a class that is used to pass the options to the prebuilt
 ///It takes following parameters:

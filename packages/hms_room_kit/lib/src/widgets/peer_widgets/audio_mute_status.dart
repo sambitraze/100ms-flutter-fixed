@@ -5,8 +5,8 @@ import 'package:provider/provider.dart';
 import 'package:flutter/material.dart';
 
 //Project imports
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
 import 'package:tuple/tuple.dart';
 
 ///[AudioMuteStatus] is a widget that is used to render the audio mute status

@@ -2,7 +2,7 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:hms_room_kit/src/widgets/poll_widgets/leaderboard_widgets/summary_box.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/leaderboard_widgets/summary_box.dart';
 
 ///[LeaderboardVoterSummary] renders the voter summary
 class LeaderboardVoterSummary extends StatelessWidget {

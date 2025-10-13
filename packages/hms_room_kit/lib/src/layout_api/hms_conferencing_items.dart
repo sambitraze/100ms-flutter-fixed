@@ -1,7 +1,7 @@
 library;
 
 ///Project imports
-import 'package:hms_room_kit/src/layout_api/hms_room_layout.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_room_layout.dart';
 
 class Conferencing {
   Default? defaultConf;

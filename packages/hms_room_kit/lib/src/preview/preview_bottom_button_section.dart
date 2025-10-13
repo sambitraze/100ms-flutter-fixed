@@ -6,11 +6,11 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/common/utility_functions.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/preview/preview_device_settings.dart';
-import 'package:hms_room_kit/src/preview/preview_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_embedded_button.dart';
+import 'package:hms_room_kit_fixed/src/common/utility_functions.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_device_settings.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_embedded_button.dart';
 
 ///This renders the bottom button section
 ///It contains the audio, video, switch camera and audio device selection buttons

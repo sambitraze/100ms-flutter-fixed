@@ -4,8 +4,8 @@ library;
 import 'package:flutter/widgets.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/screen_controller.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/screen_controller.dart';
 
 ///[HMSPrebuilt] is the main widget that is used to render the prebuilt
 ///It takes following parameters:

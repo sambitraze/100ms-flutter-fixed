@@ -7,12 +7,12 @@ import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/video_view.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/rtc_stats_view.dart';
-import 'package:hms_room_kit/src/widgets/peer_widgets/screen_share_tile_name.dart';
-import 'package:hms_room_kit/src/widgets/whiteboard_screenshare/whiteboard_screenshare_store.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/video_view.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/rtc_stats_view.dart';
+import 'package:hms_room_kit_fixed/src/widgets/peer_widgets/screen_share_tile_name.dart';
+import 'package:hms_room_kit_fixed/src/widgets/whiteboard_screenshare/whiteboard_screenshare_store.dart';
 
 ///[ScreenshareTile] is a widget that is used to render the screenshare tile
 ///It is used to render the screenshare of the peer

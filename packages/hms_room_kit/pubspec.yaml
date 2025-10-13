@@ -1,9 +1,9 @@
-name: hms_room_kit
+name: hms_room_kit_fixed
 description: 100ms Room Kit provides simple & easy to use UI components to build Live Streaming & Video Conferencing experiences in your apps.
-version: 1.1.6
-homepage: https://www.100ms.live/
-repository: https://github.com/100mslive/100ms-flutter
-issue_tracker: https://github.com/100mslive/100ms-flutter/issues
+version: 1.1.7
+homepage: https://github.com/sambitraze/100ms-flutter-fixed
+repository: https://github.com/sambitraze/100ms-flutter-fixed
+issue_tracker: https://github.com/sambitraze/100ms-flutter-fixed/issues
 documentation: https://www.100ms.live/docs
 
 environment:
@@ -14,11 +14,11 @@ dependencies:
   flutter:
     sdk: flutter
 
-  hmssdk_flutter: 1.10.6
-  intl: ^0.19.0
-  permission_handler: ^11.0.0
+  hmssdk_flutter: ^1.10.6
+  intl: ^0.20.2
+  permission_handler: ^12.0.1
   provider: ^6.0.5
-  google_fonts: 6.1.0
+  google_fonts: ^6.1.0
   draggable_widget: ^2.0.0
   badges: ^3.1.1
   shared_preferences: ^2.2.0

@@ -8,7 +8,7 @@ import 'package:provider/provider.dart';
 import 'package:tuple/tuple.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
 
 ///[NetworkIconWidget] is a widget that is used to render the network icon
 class NetworkIconWidget extends StatelessWidget {

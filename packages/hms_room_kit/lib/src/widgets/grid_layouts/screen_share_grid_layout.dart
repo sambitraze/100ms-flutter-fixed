@@ -7,13 +7,13 @@ import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/widgets/whiteboard_screenshare/whiteboard_screenshare_store.dart';
-import 'package:hms_room_kit/src/widgets/whiteboard_screenshare/whiteboard_tile.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/model/peer_track_node.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/listenable_peer_widget.dart';
-import 'package:hms_room_kit/src/widgets/grid_layouts/side_by_side_layout.dart';
+import 'package:hms_room_kit_fixed/src/widgets/whiteboard_screenshare/whiteboard_screenshare_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/whiteboard_screenshare/whiteboard_tile.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/model/peer_track_node.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/listenable_peer_widget.dart';
+import 'package:hms_room_kit_fixed/src/widgets/grid_layouts/side_by_side_layout.dart';
 
 ///This renders the tile layout when a remote peer is sharing the screen
 ///

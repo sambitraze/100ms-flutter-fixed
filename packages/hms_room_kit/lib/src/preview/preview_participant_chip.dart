@@ -5,11 +5,11 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
-import 'package:hms_room_kit/src/preview/preview_get_participants_text.dart';
-import 'package:hms_room_kit/src/preview/preview_store.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_subtitle_text.dart';
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_title_text.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_get_participants_text.dart';
+import 'package:hms_room_kit_fixed/src/preview/preview_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_subtitle_text.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_title_text.dart';
 
 ///This widget renders the UI for whether the HLS is running in the room
 ///If the HLS is running, it will show the LIVE tag

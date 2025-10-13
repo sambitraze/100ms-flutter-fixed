@@ -9,7 +9,7 @@ import 'package:provider/provider.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
 
 ///[WhiteboardWebView] is a widget that renders the whiteboard webview
 class WhiteboardWebView extends StatefulWidget {

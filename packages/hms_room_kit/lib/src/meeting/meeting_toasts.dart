@@ -5,10 +5,10 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/meeting/meeting_navigation_visibility_controller.dart';
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/src/widgets/toasts/hms_toast_model.dart';
-import 'package:hms_room_kit/src/widgets/toasts/toast_widget.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_navigation_visibility_controller.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/hms_toast_model.dart';
+import 'package:hms_room_kit_fixed/src/widgets/toasts/toast_widget.dart';
 
 ///[MeetingToasts] widget returns toast to be displayed on meeting UI
 ///A separate widget is used to avoid rebuild of whole meeting ui when controls are hidden

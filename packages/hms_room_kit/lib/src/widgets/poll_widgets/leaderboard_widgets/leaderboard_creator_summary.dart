@@ -4,7 +4,7 @@ library;
 import 'package:flutter/material.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/widgets/poll_widgets/leaderboard_widgets/summary_box.dart';
+import 'package:hms_room_kit_fixed/src/widgets/poll_widgets/leaderboard_widgets/summary_box.dart';
 
 ///[LeaderboardCreatorSummary] renders the creator quiz summary
 class LeaderboardCreatorSummary extends StatelessWidget {

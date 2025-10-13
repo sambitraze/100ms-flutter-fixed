@@ -7,9 +7,9 @@ import 'package:provider/provider.dart';
 import 'package:tuple/tuple.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/meeting/meeting_store.dart';
-import 'package:hms_room_kit/hms_room_kit.dart';
-import 'package:hms_room_kit/src/hls_viewer/hls_player_store.dart';
+import 'package:hms_room_kit_fixed/src/meeting/meeting_store.dart';
+import 'package:hms_room_kit_fixed/hms_room_kit_fixed.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_player_store.dart';
 
 ///[HLSPlayerSeekbar] is the seekbar for the HLS Player
 class HLSPlayerSeekbar extends StatefulWidget {

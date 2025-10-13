@@ -4,7 +4,7 @@ library;
 import 'package:flutter/cupertino.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/widgets/common_widgets/hms_text_style.dart';
+import 'package:hms_room_kit_fixed/src/widgets/common_widgets/hms_text_style.dart';
 
 ///[HMSSubheadingText] returns a text widget with the default theme
 ///The paramters and their default values are as follows:

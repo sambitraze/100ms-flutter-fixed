@@ -7,8 +7,8 @@ import 'package:hmssdk_flutter/hmssdk_flutter.dart';
 import 'package:provider/provider.dart';
 
 ///Project imports
-import 'package:hms_room_kit/src/hls_viewer/hls_player_store.dart';
-import 'package:hms_room_kit/src/layout_api/hms_theme_colors.dart';
+import 'package:hms_room_kit_fixed/src/hls_viewer/hls_player_store.dart';
+import 'package:hms_room_kit_fixed/src/layout_api/hms_theme_colors.dart';
 
 ///[HLSViewerMidSection] renders the mid section of the HLS Viewer containing the pause/play button
 class HLSViewerMidSection extends StatelessWidget {
