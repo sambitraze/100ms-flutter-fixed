@@ -1,6 +1,6 @@
 name: hms_room_kit_fixed
 description: 100ms Room Kit provides simple & easy to use UI components to build Live Streaming & Video Conferencing experiences in your apps.
-version: 1.1.7
+version: 1.1.8
 homepage: https://github.com/sambitraze/100ms-flutter-fixed
 repository: https://github.com/sambitraze/100ms-flutter-fixed
 issue_tracker: https://github.com/sambitraze/100ms-flutter-fixed/issues
